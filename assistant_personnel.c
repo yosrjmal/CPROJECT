@@ -10,7 +10,7 @@
  * consultation par periode, modification/suppression, suivi d'avancement,
  * detection des retards et des conflits.
  * Modules complementaires : rappels, recherche par mot-cle (+ sauvegarde fichier),
- * reinitialisation de l'agenda (option 13), suppression de la demo (option 14).
+ * reinitialisation de l'agenda (option 14), suppression de la demo (option 13).
  *
  * Fichiers de donnees :
  *   agenda.txt : sauvegarde implicite (lu au demarrage, reecrit apres chaque operation)
