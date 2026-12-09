@@ -35,7 +35,7 @@ Le projet repose sur trois structures de données dynamiques  : une **liste cha�
 
 ```
 .
-├── projet_final_ken_kteb.c   Code source (fichier unique)
+├── code.c   Code source (fichier unique)
 ├── demo.txt                  Jeu de test chargé par l'option 12
 ├── agenda.txt                Sauvegarde automatique (créé à la première exécution)
 └── README.md                 Ce fichier
