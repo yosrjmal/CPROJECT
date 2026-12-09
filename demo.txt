@@ -1,0 +1,10 @@
+1|0|2026|12|07|11|0|30|3|2|Ranger le bureau|
+2|0|2026|12|08|14|0|60|1|0|Rendre le rapport de projet|Rapport a envoyer a l'encadrant
+3|1|2026|12|09|10|0|45|2|2|Rendez-vous dentiste|
+4|0|2026|12|10|18|0|120|2|1|Reviser structures de donnees|Listes, piles, files
+5|1|2026|12|11|9|0|60|1|0|Reunion d'equipe|Salle B
+6|1|2026|12|11|9|30|30|2|0|Appel client|Preparer le devis
+7|1|2026|12|12|10|0|90|2|0|Soutenance du projet|Salle A, presenter l'application
+8|0|2026|12|14|8|0|0|3|0|Payer la facture internet|
+9|0|2026|12|15|16|0|180|2|0|Preparer l'examen|Revoir listes, piles et files
+10|1|2026|12|17|14|0|60|3|3|Rendez-vous banque|Annule par la banque
