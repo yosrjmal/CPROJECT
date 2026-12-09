@@ -40,6 +40,9 @@ Le projet repose sur trois structures de données dynamiques  : une **liste cha�
 ├── agenda.txt                Sauvegarde automatique (créé à la première exécution)
 └── README.md                 Ce fichier
 
+Remarque : fichier d'interface (essai facultatif)
+
+Un fichier d'interface (assistant_interface.c) a été ajouté au dépôt à titre d'essai uniquement. Il n'est pas demandé dans le sujet du projet et il n'est pas finalisé . Il ne fait pas partie du rendu évalué : l'application complète et fonctionnelle reste la version console décrite plus haut (assistant_personnel.c), qui ne dépend pas de ce fichier.
 Organisation interne du fichier source, par sections :
 
 1. Types et constantes
