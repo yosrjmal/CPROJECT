@@ -130,4 +130,4 @@ Les messages du programme sont volontairement écrits sans accents pour s'affich
 
 ## 7. Auteur
 
-Yosr Jmal , Rabeb Laadheri , Ons Ben Abdelkader.
+Yosr Jmal , Rabeb Ladhari, Ons Ben Abdelkader.
